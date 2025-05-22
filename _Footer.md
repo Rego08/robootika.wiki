@@ -3,7 +3,7 @@ Arduino r3 on mikrokontroller, mis juhib seadmeid ja protsesse, täites ülesand
 ![433727772-89ecd6c8-ef7e-4fdf-aa6a-68e9d7226da7](https://github.com/user-attachments/assets/a76e8a5a-42b4-40ab-8912-8fcfc6f5e014)
 Kondensaatorid
 Kondensaatori põhimõtte on lihtne hoida endas elektrit ja seda välja lasta kui toiteallikas peatub. Kondensaator on nagu väike patarei. Ühik on Farad (F).
-
+![433727143-ece56e7e-17bd-41b4-a5c8-5ad65597f657](https://github.com/user-attachments/assets/8ade377e-bd16-4c7a-91a2-bc3f11fea2c5)
 
 LCD ekraan
 LCD ekraan kuvab pilti. 
