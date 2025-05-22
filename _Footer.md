@@ -1,8 +1,8 @@
 Arduino Uno R3
 Arduino r3 on mikrokontroller, mis juhib seadmeid ja protsesse, täites ülesandeid. image 20250415_094837
-
+![433727772-89ecd6c8-ef7e-4fdf-aa6a-68e9d7226da7](https://github.com/user-attachments/assets/a76e8a5a-42b4-40ab-8912-8fcfc6f5e014)
 Kondensaatorid
-Kondensaatori põhimõtte on lihtne hoida endas elektrit ja seda välja lasta kui toiteallikas peatub. Kondensaator on nagu väike patarei. Ühik on Farad (F). ![433727772-89ecd6c8-ef7e-4fdf-aa6a-68e9d7226da7](https://github.com/user-attachments/assets/a76e8a5a-42b4-40ab-8912-8fcfc6f5e014)
+Kondensaatori põhimõtte on lihtne hoida endas elektrit ja seda välja lasta kui toiteallikas peatub. Kondensaator on nagu väike patarei. Ühik on Farad (F).
 
 
 LCD ekraan
